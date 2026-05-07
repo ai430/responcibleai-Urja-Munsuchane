@@ -164,7 +164,7 @@ Open the URL in your browser.
 | `config.py` | Plant locations, grid configuration, constants |
 | `weather.py` | Fetches weather data from Open-Meteo |
 | `forecast.py` | Physics-based P10 / P50 / P90 forecast engine |
-| `llm.py` | Groq LLM integration for AI summaries and alerts |
+| `llm.py` | LLM integration for AI summaries and alerts |
 | `map.py` | Folium satellite map visualization of Karnataka |
 | `charts.py` | Plotly forecast and driver charts |
 | `chatbot.py` | Grid assistant chatbot |
@@ -173,23 +173,6 @@ Open the URL in your browser.
 | `.env` | Stores API keys (never commit or share this file) |
 
 ---
-
-# Running in Background (Optional)
-
-To run the Streamlit app in the background on Linux/GCP VM:
-
-```bash
-nohup streamlit run app.py --server.port 3001 > app.log 2>&1 &
-```
-
-Check running processes:
-
-```bash
-ps aux | grep streamlit
-```
-
----
-
 # Security Notes
 
 - Never commit your `.env` file to GitHub
@@ -203,18 +186,6 @@ Example `.gitignore`:
 venv/
 __pycache__/
 ```
-
----
-
-# Tech Stack
-
-- Python
-- Streamlit
-- Plotly
-- Folium
-- Open-Meteo API
-- Groq LLM
-
 ---
 
 # License
